@@ -1,4 +1,9 @@
+<img src=".github/banner.png" alt="Essenz Orchestrator: un gateway y un compose para levantarlo todo" width="100%">
+
 # Essenz Master Orchestrator
+
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
 Infraestructura unificada del **Nivel 1 (Fundación)** del ecosistema Essenz.
 No reescribe ningún microservicio: usa los build contexts de cada proyecto
@@ -142,3 +147,18 @@ curl http://localhost:8080/health/events/
 curl -X POST http://localhost:8080/api/events/ -H "Content-Type: application/json" `
      -d '{"event_type":"user.registered","source":"essenz-auth","payload":{"user_id":1}}'
 ```
+
+## El ecosistema Essenz
+
+| Repositorio | Qué hace |
+| --- | --- |
+| **essenz-master-orchestrator** (este repositorio) | Gateway y Docker Compose que levantan los tres servicios |
+| [essenz-auth](https://github.com/RSNxru/essenz-auth) | Usuarios, roles y tokens JWT |
+| [essenz-notifications](https://github.com/RSNxru/essenz-notifications) | Envío por Email, Telegram, Discord y WhatsApp |
+| [essenz-events](https://github.com/RSNxru/essenz-events) | Registro y procesamiento asíncrono de eventos |
+| [essenz-securescan](https://github.com/RSNxru/essenz-securescan) | Escáner de dependencias vulnerables |
+| [essenz-portal](https://github.com/RSNxru/essenz-portal) | Landing y acceso a los proyectos |
+
+---
+
+Hecho por [Jesús Ríos Valdivia](https://github.com/RSNxru). Más proyectos en [nxru.me](https://www.nxru.me).
